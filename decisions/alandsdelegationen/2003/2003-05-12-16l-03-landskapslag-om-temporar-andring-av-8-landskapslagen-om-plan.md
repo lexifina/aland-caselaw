@@ -1,0 +1,29 @@
+---
+identifier: "ÅD 16L/03"
+court: "Ålandsdelegationen"
+kind: "landskapslag"
+title: "Landskapslag om temporär ändring av 8 § landskapslagen om planering av och landskapsandel för socialvården, antagen av lagtinget"
+docket: "D10 03 01 16"
+case_number: "16L/03"
+decided: "2003-05-12"
+source_url: "https://www.ambetsverket.ax/sites/default/files/textsida_bilaga/ad_publikation_1997-2007_web.pdf"
+source_note: "Ålandsdelegationen XIII serien, åren 1997-2007 (Mariehamn 2008); text from the PDF text layer"
+source: "Ålandsdelegationen, Statens ämbetsverk på Åland (www.ambetsverket.ax)"
+licence: "Public domain: a statement of an authority (Finnish Copyright Act 404/1961, 9 §)"
+source_retrieved: "2026-11-26"
+---
+
+# ÅD 16L/03. Landskapslag om temporär ändring av 8 § landskapslagen om planering av och landskapsandel för socialvården, antagen av lagtinget
+
+Nr 16/03, D10 03 01 16. Landskapslag om temporär ändring av 8 § landskapslagen om planering av och landskapsandel för socialvården, antagen av lagtinget
+25.4.2003 (ÅFS 49/03).
+Ålandsdelegationens utlåtande 12.5.2003:
+Landskapslagens huvudsakliga innehåll:
+Landskapslagen innehåller ändrade bestämmelser om fastställande av basbeloppen för landskapsandelarna för socialvårdens driftskostnader. Lagändringen är temporär och är avsedd att
+gälla vid fastställandet av basbeloppen för 2003.
+Lagstiftningsbehörigheten:
+Landskapslagen gäller kommunernas förvaltning, landskapets myndigheter samt socialvård på
+vilka områden lagstiftningsbehörigheten tillkommer landskapet enligt 18 § 1, 4 och 13 punkterna självstyrelselagen.
+Utlåtande:
+Ålandsdelegationen finner att landskapslagen faller inom landskapets lagstiftningsbehörighet.
+Republikens presidents beslut 6.6.2003.
