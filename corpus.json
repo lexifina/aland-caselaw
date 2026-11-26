@@ -1,0 +1,31 @@
+{
+  "corpus": "ax/caselaw",
+  "path": "aland/caselaw",
+  "name": "Case law: Åland",
+  "label": "Åland case law",
+  "language": "sv",
+  "kind": "judgments",
+  "history": "in-force",
+  "coverage": "47 decisions of Ålands förvaltningsdomstol and its predecessor courts published on finlex.fi, and 934 ärenden of Ålandsdelegationen from its register at ambetsverket.ax; one file and one commit each, dated the day decided.",
+  "history_from": "1986-01-30",
+  "record_to": "2026-11-26",
+  "checked_on": "2026-11-26",
+  "record_note": "Decisions and opinions, not laws: every commit is Kind: court. In-force is the day decided (Antopäivä on Finlex; Mötesdatum in the Ålandsdelegationen register).",
+  "in_force_trailer": "In-force",
+  "dates": {
+    "commit": "decided",
+    "time": "12:00 Europe/Helsinki"
+  },
+  "sources": [
+    {
+      "publisher": "Finlex, Ministry of Justice of Finland",
+      "url": "https://www.finlex.fi/sv/rattspraxis",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "publisher": "Ålandsdelegationen, Statens ämbetsverk på Åland",
+      "url": "https://www.ambetsverket.ax/search-ad",
+      "licence": "public domain (Finnish Copyright Act 9 §)"
+    }
+  ]
+}
